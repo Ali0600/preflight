@@ -238,9 +238,3 @@ GitHub-repo OAuth. Full plan: [docs/roadmap.md](docs/roadmap.md), [docs/spec.md]
   shadow `packages/web/node_modules` that makes overrides look broken; `npm ls <pkg> --all` shows it
   as `invalid`/`extraneous`. Verify with a real `npm audit` (not `npm install`'s summary line).
 - Git: author commits as the user only (no Claude co-author trailer); branch + PR, the user merges.
-
-## Experience Gained
-Accomplishment-style phrasing for what's built lives in the README's **Experience Gained** section —
-keep it accurate (engine + CLI + GitHub Action are real; SBOM generation and the web dashboard are
-not built yet) and separate from Features/Highlights. Don't add a "Résumé"-labelled section to
-committed docs.
