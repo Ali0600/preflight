@@ -324,21 +324,5 @@ mistaken for "all clear" when, say, the KEV feed was down and exploited-status i
 > source needs an account or an API key, it does not belong here — that constraint is the whole
 > point, and it is what keeps Preflight a drop-in.
 
-## Experience Gained
-- Built a keyless supply-chain scanner in TypeScript covering 5 language ecosystems plus GitHub
-  Actions workflows — whole-lockfile transitive scans over OSV, cached on disk for 24h.
-- Shipped one engine behind 3 surfaces: a tsup-bundled CLI, a GitHub Action that fails a PR on a
-  newly introduced CVE plus a weekly cron re-scan, and a Next.js App Router dashboard on React 19.
-- Ranked findings by real risk from 9 free data sources — EPSS exploit probability, CISA KEV, and
-  CVSS v3 base scores computed from raw vectors — and flagged malicious packages outright.
-- Modeled lockstep version sets for 13 frameworks (Expo, Angular, Nuxt, Prisma, Rails and more)
-  plus a curated known-bad-pair registry — breakage no package metadata can express.
-- Added 6 pre-CVE risk signals: install scripts, an offline typosquat heuristic, license buckets,
-  OpenSSF Scorecard, upstream deprecation or yank, and runtime end-of-life.
-- Unified every signal into one policy-as-code gate with 9 rule types, shared by the CLI and the
-  Action, and exported a CycloneDX 1.6 SBOM plus SARIF into GitHub's Security tab.
-- Built a mutation-testing harness over 315 test blocks across 30 test files; it exposed 4
-  untested code paths and 1 defect in the harness itself.
-
 ## License
 [MIT](LICENSE).
